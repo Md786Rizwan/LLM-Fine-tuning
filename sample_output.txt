@@ -1,0 +1,8 @@
+DEMO QUERY OUTPUT:
+Instruction: Identify the disease pattern based on symptoms.
+Input: fever, headache, body pain
+Output: Disease: Malaria
+Explanation: These symptoms match patterns for Malaria in the dataset.
+
+Read more: https://www.healthinbox.com/diseases/mal
+Note: This is not medical advice.
