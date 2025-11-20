@@ -89,4 +89,7 @@ All three outputs are saved in:
 - `sample_output.txt`
 - `test_case_outputs.txt`
 
+- ### Demo Video
+- https://www.loom.com/share/025e8de107614a44b3913729b76323ad
+
 ---
